@@ -1,0 +1,62 @@
+.hero-box{
+
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+	align-items: center;
+    padding: 150px 110px;
+
+   text-align: center;
+    background-image: url(../assest/images/image.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+     border-radius: 20px;
+     color: #fff;
+}
+.hero-box h1{
+    font-size: 2.5rem;
+    font-weight: 700;
+
+    margin-bottom: 1rem;
+}
+
+.hero-box p{
+    max-width: 600px;
+
+    margin-inline: auto;
+    margin-bottom: 2rem;
+
+    line-height: 1.6;
+
+}
+
+.hero-buttons{
+   display: flex;
+
+    gap: 1rem;
+
+}
+
+.hero-buttons button{
+    padding: 0.9rem 2rem;
+
+    border-radius: 50px;
+
+    border: none;
+
+    cursor: pointer;
+    transition: 0.31s;
+}
+
+
+
+#button-explore{
+    color: #fff;
+   
+  
+   background-color: transparent;
+     border: #fff solid 1px;
+
+   
+}

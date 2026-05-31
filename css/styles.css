@@ -1,0 +1,17 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+  background: #fff;
+  margin: 1rem;
+}
+
+.warpper {
+  max-inline-size: 1500px;
+
+  margin: auto;
+}
